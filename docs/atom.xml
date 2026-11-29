@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-11-28T15:52:24.963750+00:00</updated>
+  <updated>2026-11-29T11:29:07.853263+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#1de39c79b4a5</id>
+    <title>Not knowing is what lets us keep playing</title>
+    <updated>2026-11-29T11:28:48.454933+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Have we lost the ability to simply not look things up? When a proper noun comes up in conversation, someone in the room almost always looks it up. Even on our own, we look things up at every turn. For a long time this was called "googling," but now that AI has spread everywhere, people don't seem to say "googling" much anymore. So what do they call it now? No idea... I asked an AI, and the answer came right back: "There doesn't yet seem to be a word as widely established as 'googling.'"&lt;/p&gt;&lt;p&gt;No, wait. This is exactly the kind of thing I want to do less of. Not "don't look things up," but rather, practice not looking things up. Stay in the dark, hold on to some hazy, drifting impression, think, well, I suppose there's an answer out there somewhere, and that's fine too... I'll think about it, but I'll choose not to look it up.&lt;/p&gt;&lt;p&gt;A long time ago, back in the 1980s, a magazine for young people ran a special issue on the '60s, and an acquaintance of mine grumbled, "This is what they do. They turn everything into a special issue right away. We could have kept playing with it for so much longer." You mix together the things you half know and the things you don't, you get distracted, you wander this way and that, and that's how you play. Back then, magazines would take a theme like that and wrap it all up in a single issue. The know-it-alls and the eager-to-knows could just go read it. But that's not what playing is, is it.&lt;/p&gt;&lt;p&gt;These days, if you chain together a string of what used to be called googling, that is, looking things up, you can find out about almost anything. In a mere ten minutes you can lay out everything there is to know on a subject. We've grown so used to seeing the whole picture at a glance that maybe, in turn, we've lost the ability to not look things up.&lt;/p&gt;&lt;p&gt;Ever since high school, I've been thinking about a tanka by Ishikawa Takuboku: "I work and work, and still my life grows no easier. I stare at my hands." I've never studied it. I've never looked anything up about it. All these years I've just kept it around, something to chew on over a drink, and had a wonderful time playing with it. It's more fun this way, you know.&lt;/p&gt;&lt;p&gt;(Please send us your thoughts by email, today as always.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi today.&lt;/p&gt;&lt;p&gt;I know that learning things can be a kind of play too. I'm saying it anyway.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#1de39c79b4a5"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The essay argues that we've grown so accustomed to instantly looking things up that we've lost the ability to simply sit with half-knowledge, and that leaving questions unresolved can be a richer, more playful way to engage with the world, as the author's long-held, unresearched appreciation of a Takuboku tanka shows.</summary>
+    <published>2026-11-29T11:28:48.454933+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#38db8a956ea0</id>
     <title>All the games we used to play for free</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>People who instinctively try to solve any problem they see, like Nintendo's Satoru Iwata, are more common than one might think. The author compares this drive to a snack set in front of them: irresistible to work through, just as a knitting pattern invites volunteers to take it up.</summary>
     <published>2026-10-31T09:16:22.991239+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#1268c9c098dd</id>
-    <title>On getting along</title>
-    <updated>2026-10-30T09:35:15.423903+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;You know those videos where a mother dog or cat introduces her babies to a person she's come to trust? I've seen a few of them. I can't know what she's actually feeling, but from our side, the human side, I can't help reading it my own way: "I wanted you to meet them. These are my little ones, my precious, precious babies. Please be good to them." It looks as though she's bringing together the children she treasures and someone she knows she can rely on.&lt;/p&gt;&lt;p&gt;We're always being encouraged to mix: across industries, across cultures, to bring different kinds of people together. And why is it so pleasant to watch creatures of different species getting along? Unlikely pairs of animals playing together, eating together, one nursing the other's young... When a video shows me that yes, this really can happen, I can't help feeling glad.&lt;/p&gt;&lt;p&gt;Mind you, animals of the same kind getting along warm the heart plenty, too. Yes, I suppose anything getting along stirs up a kind of pleasure in whoever's watching. Watching children play together makes me happy somehow, and it's lovely to see a child doting on a pet or a doll.&lt;/p&gt;&lt;p&gt;Everybody loves seeing others get along. But, well, in real life, getting along doesn't seem all that easy. Not getting along looks like the simpler, safer choice, and perhaps it even pays off now and then. I wonder whether getting along is something a person can learn.&lt;/p&gt;&lt;p&gt;Today's question, no. 087: "Are you getting along?" And with whom? Give it some thought, and if you like, tell us by email.&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today.&lt;/p&gt;&lt;p&gt;What if you could take lessons in getting along, the way you can with a musical instrument or painting?&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#1268c9c098dd"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The essay observes that watching animals, children, or people of different kinds get along brings a quiet joy, yet getting along is hard in real life, and the writer wonders whether it's a skill that can be learned.</summary>
-    <published>2026-10-30T09:35:15.423903+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
