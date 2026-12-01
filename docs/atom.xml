@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-11-30T19:47:34.484669+00:00</updated>
+  <updated>2026-12-01T20:24:15.444046+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#11271ac5b64e</id>
+    <title>So I guess this is the very first of Itoi's standing chats (ha)</title>
+    <updated>2026-12-01T20:23:48.862651+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;So. I've decided. I've made up my mind. I have a new name for this short piece I've been writing all this time, the thing we used to call "Today's Darling," or its title, or whatever you'd call it. From now on it's "Itoi's Standing Chat," as in the kind of chat you have on your feet, in passing.&lt;/p&gt;&lt;p&gt;Let me explain. When I started this place, Hobonichi, back in 1998, I wanted it to be something like a shop that stays open on Saturdays and Sundays, too. And the proprietor of that shop, the boss, let's say, isn't really doing any particular work, but he's always there. "That old guy is always around, without fail," people grumble. That was the important part, I thought. So anyway, I showed my face pretty much every day, or rather, every single day, never once taking a break. And the things that old guy wrote were what we called "Today's Darling."&lt;/p&gt;&lt;p&gt;Back then, as a joke, I deliberately had everyone call me "Darling." Come on, it's embarrassing to say out loud, isn't it? "Darling"... It's a bit much, a bit too clever by half, and who's behind it? Me, that's who, this goofy old geezer. But as the years went by, the embarrassment wore away, and everyone, myself included, got so they could say "Darling" without batting an eye. For people who'd only just found Hobonichi, though, it was more like, "What's with this 'Darling' business?" So we said, all right, let's retire the "Darling." That's where we ended up, but (long story short) I've gone on long enough.&lt;/p&gt;&lt;p&gt;Anyway, it struck me that this is something like the standing chat of an old guy who shows up every day. In the same spirit I had when I started Hobonichi, it's a place where I talk for a little while, along the lines of "Hey, thanks for coming by again today. Oh, by the way...", sometimes casually, sometimes grudgingly, sometimes oddly in earnest. And since the old guy doing the talking is just Itoi, I can't pin it on anybody else. It's Itoi. That's what I settled on, sort of slithering my way into it. Well, if I change it again, it's not as if anyone's going to scold me. So that's the deal. Hope you'll bear with me.&lt;/p&gt;&lt;p&gt;(We're always happy to get your emails with thoughts and comments, anytime!)&lt;/p&gt;&lt;p&gt;Thanks for stopping by Hobonichi again today. Come to think of it, I realized I really do love a good chat on my feet.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#11271ac5b64e"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The author renames his daily Hobonichi column "Itoi's Standing Chat," embracing the image of a regular who shows up every day to chat briefly and informally, in place of the earlier "Today's Darling" name, which had become a joke that newcomers found puzzling.</summary>
+    <published>2026-12-01T20:23:48.862651+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#6a8e898c6758</id>
     <title>Sleep, wake up, go somewhere, eat</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The essay argues that the urge to win, something close to an instinct, drives people to need some victory in life to offset their everyday sense of losing, whether through sports, a favorite celebrity, a bet, or a child's achievement. It suggests this hunger can even fuel conflicts and compulsions like gambling.</summary>
     <published>2026-11-02T10:31:07.964509+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#380fb482a913</id>
-    <title>What people are capable of, for better or worse</title>
-    <updated>2026-11-01T10:03:10.652120+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;There are things I think I understand in my head, and yet, if I'm honest, I somehow still don't really get them. Take "personal information," which comes up so often these days. I haven't quite sorted out what I think about it. Your name and address, plus your phone number (or these days, I suppose, your email address), count as important "personal information." That much I understand perfectly well. Naturally, it would be a problem if they were used by bad people.&lt;/p&gt;&lt;p&gt;But when you have a pizza or some takeout delivered, they know your phone number, your address, your name, and very nearly your face. Maybe you sometimes order under a fake name, and maybe the handoff can happen without anyone seeing anyone, but on the whole it's normal to assume they know who you are. The person who puts letters in your mailbox can deliver them precisely because they know your name and address. It's not a pleasant way to put it, but your "personal information," and mine, isn't known only to the people we know.&lt;/p&gt;&lt;p&gt;And, speaking strictly in terms of logic, if someone you know were to become an "enemy," your "personal information" would remain in the hands of someone you'd rather didn't have it. If I may push the logic a little further: however close a company comes to perfect security, if a person who works near some crucial secret decides to leak it, that "information" can no longer be protected, just like that.&lt;/p&gt;&lt;p&gt;This is a very TV-drama sort of example, but if there were information you truly wanted to steal, one method might even be to become the person that company or organization needs most, and simply get yourself inside. At the level of nations and defense, I suppose that's what spies do.&lt;/p&gt;&lt;p&gt;I'm someone who would rather not believe that people are bad by nature, but logically speaking, human beings carry a potential, for better or worse, that can rival the failure of any vast system. Yes, "for better or worse," people are magnificent, and terrifying. And yet trying to live without trusting people is also very, very hard.&lt;/p&gt;&lt;p&gt;◆Today's question, no. 089: "How do you like your eggs?" What do you think? If you'd like, please send us your answer by email.&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. I think we'll spend our whole lives thinking about nothing but people.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#380fb482a913"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The essay argues that "personal information" is never truly contained, since anyone who serves us, from delivery workers to insiders, can access it, so the real vulnerability lies in human nature and the trust we must place in others anyway.</summary>
-    <published>2026-11-01T10:03:10.652120+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
