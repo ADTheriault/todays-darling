@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-01T20:24:15.444046+00:00</updated>
+  <updated>2026-12-03T01:35:29.780073+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#45c9cd22dcd0</id>
+    <title>It wouldn't let me fall for it. What does that mean?</title>
+    <updated>2026-12-03T01:35:14.301740+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;For some reason, out of nowhere, this phrase came to me: "It wouldn't let me fall for it."&lt;/p&gt;&lt;p&gt;Falling for something is a feeling that happens on your side, so really, you're free to go ahead and fall for whatever you like, all on your own. The other party shouldn't be at fault in the slightest. And yet it struck me that "it wouldn't let me fall for it" is something that happens all the time.&lt;/p&gt;&lt;p&gt;When you come to love something, it sort of happens before you know it, doesn't it? "Oh, I think I might like this... no, I love it!" That goes for movies and manga, for food, and for people too. Take Chiikawa, which I'm crazy about these days. At first I didn't think I liked it at all. But once it started to nag at me a little, that was the opening, and I fell for it more and more. Same with a certain ramen place, or some snack or other. Those were things I came to love more and more, too.&lt;/p&gt;&lt;p&gt;But then there are the times you meet something thinking you might like it, and you certainly don't dislike it, and you even feel like "it's pretty good," and yet it never becomes "I love it!" That happens fairly often. It's the kind of situation you'd find in a romance manga, too. The other person isn't rejecting you, and if you think about it, there's no reason you couldn't fall for them, and yet (!) they just wouldn't let you. There's goodwill, there's a good impression, but it stops right there. This happens with products all the time, doesn't it? Even among idols who seem alike, there are the ones you fell head over heels for, and "the ones who wouldn't let you fall for them."&lt;/p&gt;&lt;p&gt;Well, I've only just started thinking about this, so beyond that I honestly have no idea yet. But on the flip side, there are plenty of things in the world that did let you fall for them, and there are people and things that are being fallen for by a great many people. Then again, being fallen for too indiscriminately can't simply be called a good thing either, it seems to me.&lt;/p&gt;&lt;p&gt;(As always, I'm looking forward to your emails with thoughts and whatnot today.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi today. Falling for something really does feel wonderful, doesn't it?&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#45c9cd22dcd0"/>
+    <link href="https://www.1101.com/"/>
+    <summary>Falling in love with something happens on its own terms, and the writer wonders why some things, despite being liked and admired, never quite let us fall for them, while others draw us in effortlessly.</summary>
+    <published>2026-12-03T01:35:14.301740+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#11271ac5b64e</id>
     <title>So I guess this is the very first of Itoi's standing chats (ha)</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The writer is ending a hundred-day "reader interview" feature, reflecting on how the daily discipline loosened their writing style and how being asked questions reveals things about oneself. They also decide to extend the run by one question to fix a repeated question, marking the close of the project.</summary>
     <published>2026-11-03T10:27:24.202260+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#e491f4b543d1</id>
-    <title>Losing, losing, losing, losing, and winning now and then?</title>
-    <updated>2026-11-02T10:31:07.964509+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;I can't say everyone has it, but it seems like an awful lot of people do. It isn't an instinct anymore, and yet it's a desire that comes very close to one. I think of it as the hunger to win. People just want to win, plain and simple. Or maybe what it really comes down to is that they can't stand to stay beaten. Even in some trivial argument, people try to win, and they mean it. It's the kind of thing people tease each other about, calling it "lose-and-you-die syndrome."&lt;/p&gt;&lt;p&gt;A lot of the time it isn't even about ourselves. We root for an athlete or a team and want them to win. We want it desperately, as if we'd come apart if they lost. The things we own, the place we were born: there too, we simply want to win. Once it's between countries, or religion or ideology gets mixed in, that wanting-to-win gets tangled up in conflicts as well. And people who come to grief through gambling probably started out the same way, with "I can't stay beaten" or "I want to win," until they reached a point where they couldn't back out.&lt;/p&gt;&lt;p&gt;In ordinary life, people don't actually win very much (even sumo wrestlers don't win every bout). If anything, we're forever aware of having lost, or of not measuring up. So we need to be winning at something just to keep ourselves going. It can be sports, it can be your favorite idol hitting it big, it can be a big payout at the horse races, it can be your son's Little League game. Somewhere, at something, we want to win so that things balance out. I think that's what's going on (this is a theory I came to by watching myself, mind you). Since those of us out here in the world are mostly not winning, maybe we're buying our wins, spending money and so on to get them. That said, I don't know whether it works the same way for women.&lt;/p&gt;&lt;p&gt;◆Today's question no.090: "Is there anything you're winning at?"&lt;/p&gt;&lt;p&gt;What do you think? Give it some thought, and if you'd like, send us your answer by email.&lt;/p&gt;&lt;p&gt;Thank you for coming by Hobonichi again today. Things that aren't instincts but act just like them, they're out there, aren't they.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#e491f4b543d1"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The essay argues that the urge to win, something close to an instinct, drives people to need some victory in life to offset their everyday sense of losing, whether through sports, a favorite celebrity, a bet, or a child's achievement. It suggests this hunger can even fuel conflicts and compulsions like gambling.</summary>
-    <published>2026-11-02T10:31:07.964509+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
