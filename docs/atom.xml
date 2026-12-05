@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-04T15:28:23.071857+00:00</updated>
+  <updated>2026-12-05T11:29:52.247538+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#36fb9a6b85fd</id>
+    <title>Nobody wants that from you</title>
+    <updated>2026-12-05T11:29:31.550255+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;There are certain words in life you just never forget, aren't there.&lt;/p&gt;&lt;p&gt;You might be picturing something profound, something rich and full-bodied and deep and amber-hued... (no, you probably aren't). But if I mention, for reference, that the words in question came from the illustrious Michiko Shimizu, your impression may shift a little.&lt;/p&gt;&lt;p&gt;It was at an event at the dear old Cine Switch Ginza. In the green room were Lily Franky, Michiko Shimizu, and, well, yours truly. And there, on some impulse or other, I carelessly piped up: "You know, lately I've been putting on some muscle."&lt;/p&gt;&lt;p&gt;It must have been a big deal to me at the time. I'd been a skinny kid all my life, forever being told I looked scrawny, that I always seemed to be cold. But once I started going to the gym, muscles I had never seen before began to appear. Nobody else in the world knew about them, but the bathroom mirror and I could confirm their existence. How could that not make a man happy? I'm sure I was grinning when I said it.&lt;/p&gt;&lt;p&gt;Without missing a beat, the illustrious Ms. Shimizu dropped into the lower of her voices and said: "Nobody wants that from you."&lt;/p&gt;&lt;p&gt;It stung, but I knew she'd hit the mark. Lily was there too, and he remembers the moment as well. "Nobody wants that from you" (echo, echo...). It was just too true. The only ones wanting it, the only ones delighted by it, were me and the mirror. All right, I get it, I get it so well it hurts. I've engraved it on my heart.&lt;/p&gt;&lt;p&gt;I've lived nearly thirty more years since then, and I've muttered those engraved words to myself more times than I can count. And here's the thing: it isn't only about me. It's the old proverb turned inside out. Remember your own foolishness, then go look at everyone else's.&lt;/p&gt;&lt;p&gt;People so often want to preen and show off about things they aren't particularly good at, things nobody is especially pleased to see. They love to put on display what is clumsy, or shallow, or thoroughly ordinary, and in doing so they impose on people who never asked for any of it. When all the while, there are other things they could offer that people would actually want.&lt;/p&gt;&lt;p&gt;There's no punchline, but I'll take my bow here...&lt;/p&gt;&lt;p&gt;(I'll be waiting, very eager to read your emails with any thoughts you have.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. Well now, the world is full of people like the landlord in that old rakugo story, the one who makes all his tenants sit through his dreadful chanting.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#36fb9a6b85fd"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The writer recalls a green-room moment when Michiko Shimizu bluntly told him, "Nobody wants that from you," after he boasted about his newly built muscles, and he now sees the lesson as a warning against people showing off what nobody asks to see.</summary>
+    <published>2026-12-05T11:29:31.550255+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#f082256870d2</id>
     <title>Picking up words and collecting them</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The author describes being raised on constant warnings against complacency, which left them scolding themselves before every task and always checking for pitfalls. They conclude that difficulty and ease are two sides of the same coin, and that one can take things seriously while still doing them with a laugh.</summary>
     <published>2026-11-05T10:19:56.737337+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#e9520b0aca14</id>
-    <title>Staff meals, home cooking, and the pleasures of everyday life</title>
-    <updated>2026-11-04T10:27:22.235077+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Of course there's nothing wrong with the "supreme flavors" of famous, wildly acclaimed restaurants, or with places boasting however many Michelin stars. But what I really want to eat is the staff meals and home cooking of the people who make that kind of food. I know plenty of them will say, "Oh, I don't cook at home," and if that's the case, then I'd like to try whatever good little place in the neighborhood they love.&lt;/p&gt;&lt;p&gt;This idea has been pretty fundamental to me ever since I started Hobonichi. When I launched a series with Takaaki Yoshimoto, a thinker known for being notoriously difficult, I even titled it "Takaaki Yoshimoto's Staff Meals." Not a showpiece made with expensive ingredients and no effort spared, but the everyday food someone sets in front of you with a casual "Stay and eat." That's the kind of thing you can keep close company with for a long time. Sure, the high-end, the lavish, the delicate, the supreme, the ultimate, they're all fine. But somehow, what I look forward to is "the usual."&lt;/p&gt;&lt;p&gt;Recently I came across a manga series called Nishimochi's Everyday. Apart from the work the artist produces as a professional cartoonist, there's this one extra line devoted to drawing daily life. It's done diary-style, in simple lines, and yet reading it feels like having a pleasant conversation with someone you're close to. Yes, it's exactly that: a staff meal, home cooking.&lt;/p&gt;&lt;p&gt;Come to think of it, Yuko Higuchi's Boris Picture Diary, a loose, easygoing four-panel strip about everyday life, was wonderful too, and Ayako Ishiguro's Tenmaru and Family Picture Diary was genuinely funny and I adored it. But both of them stopped at a certain point. I suspect maybe they quit "before it turned into real work," but as a reader, I'd have happily kept reading them forever. Work that's made lightly, almost offhandedly, like home cooking, with no intention of impressing anyone: I like it so much that I'd almost say I prefer it.&lt;/p&gt;&lt;p&gt;Today's question, no. 092: "What's your favorite snack, or your favorite thing to nibble on with a drink?" Give it a little thought. If you'd like, write it in an email and send it our way.&lt;/p&gt;&lt;p&gt;Thank you for coming by Hobonichi again today. Now that I think of it, our Everyday Pleasures Fair might be something along the same lines.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#e9520b0aca14"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The essay argues that ordinary, unpretentious everyday food and creative work, like a staff meal or home cooking, often matter more than the lavish and acclaimed, because they offer a warm, lasting sense of companionship. The author illustrates this through Hobonichi's projects and diary-style manga that feel like casual conversation with a friend.</summary>
-    <published>2026-11-04T10:27:22.235077+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
