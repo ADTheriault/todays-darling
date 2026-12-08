@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-07T20:19:31.646395+00:00</updated>
+  <updated>2026-12-08T13:56:29.704618+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#8544dd0fcba7</id>
+    <title>So much for the perfect decision</title>
+    <updated>2026-12-08T13:56:13.085973+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Sometimes I look back and think, if I'd been a little smarter back then, I never would have made that call. Other times I think, if I'd been a little more conscientious back then, I surely wouldn't have made that mistake. And then there are the times I knew perfectly well what was going on and just left it alone. That was a truly hopeless decision, and yet, thanks to it, things turned out wonderfully.&lt;/p&gt;&lt;p&gt;Things I'd never have done if I'd thought them through. Things I knew better than to do but couldn't stop doing. Bad things I did because I simply didn't think enough. There are quite a lot of them, really. And there are things I couldn't do because I thought and thought and overthought them, and leaps I never took because I was scared of something.&lt;/p&gt;&lt;p&gt;So, does the optimal, best possible decision lead to the best possible outcome? Well, you know, it doesn't really work that way. Because in today's world, the optimal, best possible decision is supposedly what everyone is making. Any other choice, anything you overlooked, gets labeled as "not thinking it through" or "a mistake," and you're seen as no good, or immature, or not trying hard enough.&lt;/p&gt;&lt;p&gt;Losing out on some opportunity because you weren't paying attention, getting stuck in place because your mind was elsewhere, I think that kind of thing actually happens all the time. But sometimes it's also exactly why things worked out.&lt;/p&gt;&lt;p&gt;Wandering off course, slacking off halfway, running the wrong way, crashing into things, getting crashed into, meeting people, parting ways, having accidents, apologizing. I've forgotten most of it, but I'm sure my path was never "optimal and best" the whole way through. And now here I am, carrying on from where all that left off. Even now, there's no guarantee I'm making the "optimal and best" decisions. I suspect it's the same for everyone, you and me, all of us.&lt;/p&gt;&lt;p&gt;(If you'd like to be my partner for a little "standing chat," please send me an email.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. I had a feeling this would come across better if I wrote it without lining up any specific examples.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#8544dd0fcba7"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The essay argues that the "optimal" decision is not the only route to a good outcome: our lives are shaped as much by missteps, accidents, and lapses in attention as by careful planning, and no one's path is ever truly optimal.</summary>
+    <published>2026-12-08T13:56:13.085973+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#4deeaaefe6dd</id>
     <title>Yeah, work really does keep changing, doesn't it.</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The writer describes daily copying of Chiikawa drawings as a discipline that quiets their self-doubt, even though they feel they cannot truly capture the original's spirit and motion. They suggest that faithfully reproducing a model's form falls short of really learning it.</summary>
     <published>2026-11-08T09:51:16.974029+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#38e8d9dd116b</id>
-    <title>As I kept writing, it took a turn</title>
-    <updated>2026-11-07T09:37:04.367727+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Children are fools. Or rather, children do foolish things. This is a theory I arrived at through my own experience, but it has only grown sturdier the more I've heard other people's stories.&lt;/p&gt;&lt;p&gt;If you jump off something high while holding an open umbrella, you'll float gently down and won't get hurt. Most kids (mostly boys, I'd guess) must have believed this right up until they tried it. Still, one attempt is all it takes to reach the correct conclusion.&lt;/p&gt;&lt;p&gt;They collect things with no idea what they're collecting them for. Pill bugs, bagworms, some kind of trading card, stickers, whatever it is, they set about collecting it. However many years they keep at it, at some point they've simply stopped. Nobody knows why they stopped, but then nobody knows why they started, either. What you come to realize is that the very idea of a reason doesn't exist for them.&lt;/p&gt;&lt;p&gt;As a rule, big things are better and small things are worse. That's the verdict, and it gets applied in every situation imaginable. "Huge!" is a compliment, and in most situations they'd like to be huge themselves.&lt;/p&gt;&lt;p&gt;As I slowly dredge up memories like these, there's something I can't help noticing, whether I like it or not. I started out talking about children, but adults, even if they dip it all in batter and deep-fry it, are pretty much the same, aren't they? Adults are fools too. Or rather, adults do foolish things too.&lt;/p&gt;&lt;p&gt;It isn't only an adult living inside an adult. Some unchanging child ingredient is mixed in there, living on inside the adult-shaped container. And that brings good things, bad things, and awkward things. Just because you've grown up doesn't mean you get to go around acting clever.&lt;/p&gt;&lt;p&gt;◆ Today's question, if you'll pardon the intrusion, No. 095: "Am I a fool?" Give it some thought, and if you feel like it, write it up in an email and send it our way.&lt;/p&gt;&lt;p&gt;Thanks for stopping by Hobonichi again today. Maybe the very heart that says "yeah, me too" is what qualifies you as a grown-up.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#38e8d9dd116b"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The essay argues that children's foolishness is a universal trait that never fully disappears, and adults remain foolish too, with a childlike part of everyone persisting beneath the grown-up exterior. Recognizing that shared foolishness, the author suggests, is itself a mark of maturity.</summary>
-    <published>2026-11-07T09:37:04.367727+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
