@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-08T19:10:20.492302+00:00</updated>
+  <updated>2026-12-09T15:56:11.966231+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#7b78c6bcb99e</id>
+    <title>I say it every day, but hey, how are you doing?</title>
+    <updated>2026-12-09T15:55:52.067415+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Deciding to think of the words I string together here as a kind of street-corner chat was one of the better ideas I've had. I don't have to brace myself, I can talk about things I'm still halfway through thinking about, and nobody's ever going to mistake it for an editorial. Oh, I'm sure I'll sometimes write things that don't quite suit a casual chat. But even then, the point is, it's still just a chat.&lt;/p&gt;&lt;p&gt;Once I'd settled on that, putting up an email link every day and asking for some kind of reaction turned out to be a good move too. It's like an old guy chatting on the street, and a neighbor who's been half-listening pipes up with, "Oh, that reminds me, I..." So I imagine you don't need to stand on ceremony either. I'm not looking to argue, and I'm not soliciting a wide range of opinions. It's just the pleasure of something like idle talk. And idle talk is a kind of massage, after all. Not a collision, more like a gentle touch. I get to hear some lovely stories here, and it's a real joy. Your emails aren't read only by me. Everyone at Hobonichi looks forward to them, so this massage room is a lively place.&lt;/p&gt;&lt;p&gt;Now, let me keep this chat going just a little longer. The year's almost over already, but I have a secret to confess: since January 26th of this year, for eleven months right up to this very moment, I've been wearing the same pair of jeans. I wear them for a week straight, wash them, dry them, and put them right back on. The goal, of course, is to age the denim. I want to wear them into the ground and raise my own jeans. "Growing" happens to be a theme of the Hobonichi Techo, too, and I wanted to see whether an old guy could patiently raise a pair of jeans the way young people do, so I've been sticking with it. Let's see, I'd say they're about halfway grown by now. I plan to keep at it into next year. I have a feeling the time to stop will arrive naturally, all on its own. I am, well, sacrificing some of the fun of fashion, after all.&lt;/p&gt;&lt;p&gt;I bet you've got something you're growing too, haven't you?&lt;/p&gt;&lt;p&gt;(Feel free to send me your thoughts by email.)&lt;/p&gt;&lt;p&gt;Thanks for stopping by Hobonichi again today. Here's hoping Hobonichi becomes something three generations of a family can enjoy together.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#7b78c6bcb99e"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The author frames his daily writing as relaxed street-corner chat rather than formal editorial, and uses it to share his eleven-month experiment of wearing the same jeans to slowly "grow" them, inviting readers to consider what they are growing too.</summary>
+    <published>2026-12-09T15:55:52.067415+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#8544dd0fcba7</id>
     <title>So much for the perfect decision</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>This essay reflects on the Bungaku Free Market and Hobonichi's volunteer-run participation, arguing that a relaxed, slightly outsider stance, rather than anxious perfectionism, lets people enjoy and learn from community-driven events while still picturing the perspectives of everyone involved.</summary>
     <published>2026-11-09T10:53:26.507083+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#d01da9cd48da</id>
-    <title>Here I am, at my age, still saying things like this</title>
-    <updated>2026-11-08T09:51:16.974029+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;I started something I call "Chiikawa rinsho," copying Chiikawa drawings the way calligraphy students copy from a master's model, and I still haven't quit. Nobody has actually told me, "You'll never stick with it." But I'm sure somebody would, so from the very start I've been stubbornly refusing to quit (ha). Well, if I'm honest, the one most likely to say it is me. But it's still going, you hear that, self?&lt;/p&gt;&lt;p&gt;Doing something every day is genuinely fascinating. When you repeat more or less the same thing over and over, the "extra thinking," the quibbling and the excuses, starts to fall away. That alone makes it good training for me.&lt;/p&gt;&lt;p&gt;Rinsho doesn't ask you to be original in the first place. Some individuality is bound to slip through, but the idea is simply to write it the way the model shows you. Chiikawa rinsho is drawing rather than lettering, but it's the same in that you're following the path a brush or pen traveled. Someone like me, though, short on both spirit and skill, can't actually follow that movement. It's probably like copying your dance teacher's moves and still not really dancing. I'm supposedly looking right at the model, yet I'm not seeing it. I suppose I could just trace where the lines and dots fall, but then the motion, the thing that actually happened there, would freeze in place and die. And since I don't have the posture or the technique for that motion, I can't move the brush or pen the way I mean to. Dots, circles, straight lines: I can't draw a single one of them properly.&lt;/p&gt;&lt;p&gt;Having said all that, I'm not discouraged. I'm drawing again today. I post them on Twitter like I'm handing in homework, and some people kindly tell me, "You're getting better!" To which I say: oh no, not at all, but I'm not stopping. And once again it hits me how wonderful the teacher who drew the originals really is.&lt;/p&gt;&lt;p&gt;◆Today's question no. 096: "What are you learning, or imitating?" Have a think. If you like, send your answer by email.&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. Whether it's singing or dancing, I guess getting the shape right just isn't enough.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#d01da9cd48da"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The writer describes daily copying of Chiikawa drawings as a discipline that quiets their self-doubt, even though they feel they cannot truly capture the original's spirit and motion. They suggest that faithfully reproducing a model's form falls short of really learning it.</summary>
-    <published>2026-11-08T09:51:16.974029+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
