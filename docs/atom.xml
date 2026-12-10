@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-09T15:56:11.966231+00:00</updated>
+  <updated>2026-12-10T17:42:33.746914+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#389de9b16483</id>
+    <title>My one special pecking order</title>
+    <updated>2026-12-10T17:42:14.599674+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;I try, as much as I can, not to look up to people or look down on them, and I think I'm probably someone who doesn't do it much. There is, however, exactly one person I've decided to look up to. It isn't a matter of logic. That's just how it is. That person is Eikichi Yazawa.&lt;/p&gt;&lt;p&gt;I don't go around calling him "Boss" when we meet or anything. No matter how normally we're acting, he's simply "above." It was settled by my animal instincts. You know how when two dogs meet, a pecking order gets sorted out on the spot? It's that same feeling, and I've lived with it all this time.&lt;/p&gt;&lt;p&gt;Yesterday was his Budokan concert for this year. I'd already watched the recording of the WOWOW broadcast, so I knew roughly how the show would go. But once you're there in person, looking up at him, there's just nothing you can do. The moment Eikichi Yazawa appears, it's as if an enormous caption floats in the air above him, reading "Leave it to me!"&lt;/p&gt;&lt;p&gt;I mean, come on, where these days can you find a hero who makes you think "Leave it to me"? In English, I suppose it would be "I got this!" But if we're going with my own translation, it's "OK!" Get it? As in "I Love You, OK." I love you, leave it to me. That sense of "I've got this" is beyond any president, any athlete, any actor, anywhere. After all, he's the one above me. Granted, I also have a boss at home, but that's a different kind of strength.&lt;/p&gt;&lt;p&gt;Up until the concert, I'd been feeling a little worn out myself, what with all the end-of-year busyness. But watching a 77-year-old keep roaring at full volume, watching a man whose smile only grew wider the closer the show got to its end, somehow I ended up full of energy again. Thank you very much, baby.&lt;/p&gt;&lt;p&gt;I don't look up to people or down on them, but this one special pecking order of mine is staying exactly as it is. It's kind of nice to have something like that, don't you think? No matter how old I get, I want to keep losing to Eichan!&lt;/p&gt;&lt;p&gt;(Feel free to send me an email about this little chat, too. Thanks.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. By the way, I'm actually about a year older than him. Rock 'n' roll ♫&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#389de9b16483"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The writer, who rarely looks up to anyone, admits to one exception: rock singer Eikichi Yazawa, whom they feel an instinctive, unreasoned deference toward. Seeing him perform at Budokan at age 77 leaves them re-energized and happy to keep "losing" to him.</summary>
+    <published>2026-12-10T17:42:14.599674+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#7b78c6bcb99e</id>
     <title>I say it every day, but hey, how are you doing?</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The author argues that a long life does not feel short in hindsight: each of their 28,489 days is substantial, and seventy-eight years is a long, rich span, not a flash that passed quickly.</summary>
     <published>2026-11-10T10:45:25.200181+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#882d42bf716b</id>
-    <title>The distance that lets you watch with an easy heart</title>
-    <updated>2026-11-09T10:53:26.507083+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;The Bungaku Free Market, the big literary fair at Tokyo Big Sight, is really something, isn't it? It was started by people who thought, "This is what we want to do," and others who felt the same way gathered around them, until it grew into something huge. I suspect they've done it almost entirely without help from professionals. I imagine they've worked hard thinking everything through: if we do it this way, this problem will come up; if that happens, we'll end up with this. But there's no such thing as a perfect event anywhere, so unless something is actually dangerous, it's fine to just do it and fix things as you go. Being an outsider, I can say that sort of thing breezily, without turning into a worrier. I feel the same way about the Hibiya Music Festival that Seiji Kameda and his team have been working so hard on all these years. Watching from a little way off, I can stay calm.&lt;/p&gt;&lt;p&gt;You could call that irresponsible, and maybe it is. But this kind of "watching from a distance" matters. When you're the ones running the show, a certain tension inevitably comes with it, so even with smiles on your faces, the planning and execution tend to come out a bit stiff. That said, most of what Hobonichi does seems to look like we're "just laughing our way through it." I think that's sort of our signature.&lt;/p&gt;&lt;p&gt;This time, the writers of Hobonichi's "3-Minute Column" have been busily pitching in on what amounts to a volunteer basis, and since the venue is only open for a short time, everyone seems relaxed in their own way. This is going to be a good experience for them. They've got a booth, and they made books to sell, but their participation has a slightly hobbyist feel to it. Watching the other booths and the way the organizers run things from that kind of distance must have been a real education. Making, selling, buying, wandering around, keeping watch: whatever role people were in, I bet they were all using their imagination to picture what it's like for those in the other roles.&lt;/p&gt;&lt;p&gt;As for me personally, it was the first time in a while that I spent hours locked in battle with the call of nature.&lt;/p&gt;&lt;p&gt;◆Today's question, no. 097: "Who do you want to see right now?" Simple as that. If you like, write your answer in an email and send it in.&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. It's nice, too, that the rest of the Hobonichi crew went along to look around and cheer them on.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#882d42bf716b"/>
-    <link href="https://www.1101.com/"/>
-    <summary>This essay reflects on the Bungaku Free Market and Hobonichi's volunteer-run participation, arguing that a relaxed, slightly outsider stance, rather than anxious perfectionism, lets people enjoy and learn from community-driven events while still picturing the perspectives of everyone involved.</summary>
-    <published>2026-11-09T10:53:26.507083+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
