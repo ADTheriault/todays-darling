@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-10T17:42:33.746914+00:00</updated>
+  <updated>2026-12-11T19:00:04.449152+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#6c1965c4c946</id>
+    <title>On the memories I've been trying to forget</title>
+    <updated>2026-12-11T18:59:48.004909+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;One of the books collecting my writing carries the title "I remembered it, and it became a memory." And the tagline for the Hobonichi Techo app is "To be alive is to make memories."&lt;/p&gt;&lt;p&gt;"Memory" is an enormous word. And I get the feeling it turns up in everyday life even more often than words like "love" or "life." A person is something like a lump of memories. If every one of my memories were to vanish, would I really still be there? I'd want them not to disappear, wouldn't you? They needn't be plentiful, but I'd want my memories to just keep piling up, layer on layer, as they are.&lt;/p&gt;&lt;p&gt;And yet, even as I say that, I'm reminded that memories aren't all good ones... not by a long shot. For all my talk of not wanting them to disappear, there must be some I've deliberately erased myself. Not the things I've simply forgotten over time, but the things I wanted to forget, and so have treated as though they never happened. The truth is, those are memories too, and they haven't really vanished without a trace.&lt;/p&gt;&lt;p&gt;Sometimes I don't want to remember because the fault was mine. Of course, sometimes it wasn't. Sad things, painful things, wrong things. There's no way anyone could say "all memories are beautiful." This isn't a song lyric. There's no way they're all that beautiful. Up to this point, that's simply my honest feeling, as I am right now.&lt;/p&gt;&lt;p&gt;But just a little, I find myself imagining something different. That even the things I tried so hard to forget might, perhaps, just possibly, be memories I don't want to lose. I can't bring myself to feel that way yet. But if I ever came to cherish even the memories I'd rather not recall, that might be a kind of happiness I've never known before. Only a little, but I can't say the thought hasn't crossed my mind...&lt;/p&gt;&lt;p&gt;(I'd love to hear your thoughts on this little roadside chat, so feel free to send me an email.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. Here in Tokyo, too, a cold winter rain was falling. I wonder what today will bring.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#6c1965c4c946"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The essay reflects on how memories make up who we are, even painful ones we've tried to erase, and wonders whether one day the writer might come to cherish even those unwanted memories.</summary>
+    <published>2026-12-11T18:59:48.004909+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#389de9b16483</id>
     <title>My one special pecking order</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The essay argues that prison's real punishment is the loss of everyday freedoms, the countless small choices about when to eat, sleep, work, and see people, which we take for granted until they're gone. The writer reflects on how precious this freedom is and wonders whether they may be squandering their own.</summary>
     <published>2026-11-11T10:18:40.794815+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#84ca2a65f15d</id>
-    <title>This time, the congratulations come from me</title>
-    <updated>2026-11-10T10:45:25.200181+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Once a certain amount of time has gone by, people often say, "It went by in a flash." They say things like, "It felt long, but really it was short." Today I turned seventy-eight, and let me tell you, it did not go by in a flash. Not even close. I don't for a moment think it felt long but turned out short. It's long. Seventy-eight years, in its own way, is not short at all. I want the eighteen-year-olds to know this, and the sixty-eight-year-olds too.&lt;/p&gt;&lt;p&gt;Every single day, you wake up and you go to sleep, you work and you play, you laugh, you grieve, you get angry, you get bored, and you do all of it, day after day. I don't remember being born, but I remember a surprising amount from when I was very small. And after that, as a boy, as a young man, and once I'd become a working adult of sorts, I've held on to it, piece by piece. And yet what I've forgotten is far, far greater.&lt;/p&gt;&lt;p&gt;There hasn't been a single day I spent out cold, so if you count them up one at a time, that makes 28,489 days I've been alive. Try counting on your fingers, one, two, three, four, five. Even getting to a thousand is hard work. That's folding a finger down a thousand times. It's a lot. Nobody would even try. And yet living, day by day, is something we do every day, and we keep it up for tens of thousands of days. 28,489 of them, say. It's not as if I've lived each of those days with all my might. Still, I think it's really quite something.&lt;/p&gt;&lt;p&gt;It feels like I've seen a lot of people off, and I've met many more. Far from going by in a flash, it's been more long days than I could ever remember. And today, one more day gets added to the pile. Pretty amazing, really.&lt;/p&gt;&lt;p&gt;Today's question, no. 098: "What happened for you this year?" Think back, and if you like, write it in an email and send it our way.&lt;/p&gt;&lt;p&gt;Thank you for coming by Hobonichi again today. Let's make today the day I celebrate you.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#84ca2a65f15d"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The author argues that a long life does not feel short in hindsight: each of their 28,489 days is substantial, and seventy-eight years is a long, rich span, not a flash that passed quickly.</summary>
-    <published>2026-11-10T10:45:25.200181+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
