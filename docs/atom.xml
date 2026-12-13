@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-12T17:43:44.690795+00:00</updated>
+  <updated>2026-12-13T17:00:25.543162+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#1014963e6506</id>
+    <title>Here in Tokyo, looking at Tokyo Tower</title>
+    <updated>2026-12-13T17:00:02.134766+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;I'm going to start writing whatever comes to mind, without looking anything up. It's about Tokyo Tower. It was finished in 1958, that much I remember. And it's 333 meters tall, right? Have I got that right? How a thing like that came to be built in the first place, I'm going to keep going without checking that either. If I remember correctly, it belongs to a company called something like the Japan Radio Tower Corporation. It isn't some "public" thing run by the Tokyo government or NHK. I'm not verifying any of that, either. Let's just keep this little street-corner chat going.&lt;/p&gt;&lt;p&gt;It's obviously modeled on the Eiffel Tower in Paris, I'd say. Maybe it all started with "Wouldn't it be nice to have one of those?" Sure, there was also "Hey, it'd be handy for sending out broadcast signals." I hear the Eiffel Tower works as a radio tower too, apparently. But more than anything, isn't the image of "What if we just put up one really tall tower?" so wonderfully easy to grasp? Broadcasting, tourism, of course it's useful for all that, but it's the scenery, the scenery. It went and decided what Tokyo looks like.&lt;/p&gt;&lt;p&gt;Take the film Always: Sunset on Third Street. Without the sight of Tokyo Tower slowly going up, it would be in real trouble. Mothra's larva spun its cocoon on Tokyo Tower, too, and whether it's King Ghidorah, or Gamera, or of course Godzilla, the tower is your proof that they're rampaging through Tokyo.&lt;/p&gt;&lt;p&gt;Come to think of it, the art director Tsuguya Inoue says he came up to Tokyo from Kyushu on a Super Cub, and he tells me, "I rode the whole way with Tokyo Tower as my landmark." You can't see Tokyo Tower from Kyushu, but you know what, that's fine.&lt;/p&gt;&lt;p&gt;Paris wouldn't be Paris without the Eiffel Tower. And Tokyo, without Tokyo Tower, then what?! I want to put the question to you. "Well, then what?!"&lt;/p&gt;&lt;p&gt;Right in the middle of the city of Tokyo, a 333-meter tower goes up. No, more than that: the very idea of "Let's build something like that" has been shaping the Tokyo skyline ever since, it really has. Of course the engineering, the spirit, the money it took to actually build it were all indispensable, but above everything else, it's that first sketch. Tokyo, with Tokyo Tower in it. I think I'll take another long, quiet look at Tokyo Tower today...&lt;/p&gt;&lt;p&gt;(Send me an email with your thoughts on this little street-corner chat, even if they're only half-formed.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today.&lt;/p&gt;&lt;p&gt;There may be days I don't see my wife's face, but there's never a day I don't see Tokyo Tower.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#1014963e6506"/>
+    <link href="https://www.1101.com/"/>
+    <summary>This casual, unverified reflection on Tokyo Tower argues that the tower's real significance lies less in its practical uses than in the simple, powerful idea behind it, which has shaped Tokyo's identity and skyline. Its image has become woven into the city's films, culture, and everyday life.</summary>
+    <published>2026-12-13T17:00:02.134766+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#d3d697839276</id>
     <title>Punch, please be happy, even if it can only start now</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>People living in any era cannot foresee how dramatically their world will change, from the pyramid builders to the Edo castle's transformation into the Imperial Palace. Yet even amid that constant change, the author suggests that focusing on what stays the same can make the past, present, and future easier to understand.</summary>
     <published>2026-11-13T10:30:18.721474+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#4d97c7c6f8a2</id>
-    <title>Trivial things not even worth writing about</title>
-    <updated>2026-11-12T10:38:11.082668+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Give a piece the title "Trivial things not even worth writing about," and suddenly whatever you write becomes material. This is nothing more than a passing whim, but let's give it a go.&lt;/p&gt;&lt;p&gt;First, I wake to my iPhone alarm. It's Koji Tamaki's "Melody," and I scramble to shut it off the moment the opening words come in. Once I'm up, I sync the Oura Ring I wore overnight and check how I slept. Usually, not all that well. My sleep score is in the 70s on a good night and the 50s on a bad one, and I'm forever wishing I could pay back this thing they call sleep debt.&lt;/p&gt;&lt;p&gt;I take my wake-up pills with 50cc of water from the kettle. I fold the duvet in half and tidy it away. I head to the washroom, into the toilet, out again. I strip down to my underpants and weigh myself. 63 kilos. Even when it changes, it's almost always within a kilo. I don't use the word "almost" much in my writing. The "almost" in Hobonichi, whose name means "almost daily," already puts me over my maximum allowance.&lt;/p&gt;&lt;p&gt;I take out the mouthguard I wear because I grind my teeth. I brush, currently with a Doltz sonic toothbrush. Rather than loungewear, I get about halfway into the clothes I'll go out in. Right before I actually head out the door, I'll reconsider and add a few things.&lt;/p&gt;&lt;p&gt;Vegetable juice, at the moment whatever comes in a carton. Into the shaker go protein powder, dextrin, Calpis and soy milk, and I shake away while looking over the sports paper. Certain kinds of information I read with obsessive thoroughness. I glance through the print edition of the Nikkei too, but try not to read too much of it. If my "friend at home" asks me something, I'll tell her whether I'd like bread or rice; if she isn't around or doesn't ask, I figure something out myself.&lt;/p&gt;&lt;p&gt;Good grief, that's already about thirty minutes. All of the above happens in nearly exactly the same way every day. It's a bit like Ichiro's routine at the plate. Truly, a morning with nothing particularly happy in it, but nothing unhappy either.&lt;/p&gt;&lt;p&gt;◆ "The Second-to-Last Question," no. 100: "Did you enjoy the interview?"&lt;/p&gt;&lt;p&gt;If anything comes to mind, please write it in an email and send it along. Thank you for stopping by Hobonichi again today.&lt;/p&gt;&lt;p&gt;Actually, last night I dropped a teacup and broke it.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#4d97c7c6f8a2"/>
-    <link href="https://www.1101.com/"/>
-    <summary>This essay is a playful, observational account of an ordinary morning, where the writer finds material in mundane routines like waking, sleep tracking, and breakfast. Its quiet insight is that a daily life with "nothing particularly happy, but nothing unhappy either" is worth noticing, and that giving small things a title is enough to make them worth writing about.</summary>
-    <published>2026-11-12T10:38:11.082668+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
