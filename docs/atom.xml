@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-16T15:47:27.853966+00:00</updated>
+  <updated>2026-12-18T09:09:12.123452+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#ce473685d095</id>
+    <title>The one sure way to become a cool grown-up</title>
+    <updated>2026-12-18T09:08:52.823923+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;This just occurred to me, so I'm writing it down, but it's not the kind of thing you can say with a straight, knowing face. It's best said with a bit of a grin. Something like the expression Ryutaro Kamioka used to wear back in the day. Who would it be now, I wonder... Tsurube, maybe. It's one of those things where you mean it, but you can't help asking yourself, "Am I really the one who should be saying this?" There are plenty of things like that, mind you. All right, here goes. I'll start on the next line.&lt;/p&gt;&lt;p&gt;There is a way to become a cool grown-up, guaranteed. Man or woman, it doesn't matter, and age doesn't matter either. If anything, I'd say looks don't matter at all. I mean the kind of person you just somehow find cool. That person is someone who doesn't speak ill of others. If you can truly hold to this, all the way, you will become a cool grown-up without fail.&lt;/p&gt;&lt;p&gt;Every new year, I write "Don't speak ill of others" in my Hobonichi Techo as a promise to myself, and I have never once managed to keep it. Which means I still haven't become a cool grown-up.&lt;/p&gt;&lt;p&gt;If you think that sounds easy, well, good for you. You're already cool! And there do seem to be cool grown-ups out there, here and there. That's fine by me. What a nice world that would be. But most people are not cool grown-ups. Somewhere along the line, they let a bad word about someone slip out, and the worst of them are at it all year round, morning, noon, and night. Take a stroll around the internet and it's everywhere (the bad-mouthing, I mean).&lt;/p&gt;&lt;p&gt;Now, if this alone doesn't feel like enough, you could add things like "Don't brag to people about yourself" or "Don't lie to people," but there's no end to that sort of list. Honestly, I feel like a little bragging or lying could be forgiven. Anyway, the one rule, "Don't speak ill of others," is enough, don't you think?&lt;/p&gt;&lt;p&gt;"Is it all right if I write it quietly in my diary?" you ask? That's fine. You can keep your cool grown-up status. The first step is to aim for it yourself, this year and next year too.&lt;/p&gt;&lt;p&gt;(Send me an email. I'll read it. I'll be waiting.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. Come to think of it, Chiikawa and friends never speak ill of anyone.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#ce473685d095"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The author argues that the surest way to become a cool grown-up is to never speak ill of others, a simple rule they admit they've never managed to keep, yet they still see it as the foundation of genuine coolness, regardless of age, gender, or looks.</summary>
+    <published>2026-12-18T09:08:52.823923+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#be2eb4b91291</id>
     <title>Punch, Santaro, and a mother</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>Hobonichi's staff describe their workplace as neither cold nor brutal, but a place where hard work and fun coexist and where everyone is genuinely kind. They invite prospective interns to see for themselves through a series of candid crew interviews about what joining is really like.</summary>
     <published>2026-11-17T11:28:10.712209+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#885e0f465c90</id>
-    <title>Now I know about biofilm</title>
-    <updated>2026-11-16T10:37:23.819840+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;A few years ago I came across the word "biofilm," and I can't help wondering how many people know it. It sounds kind of cool, doesn't it? "Bio"! "Film"! It sounds like some hot new product. You can just picture someone saying, "Oh, out on the cutting edge, everyone's gone biofilm now." That's not what it is, though.&lt;/p&gt;&lt;p&gt;Biofilm is the slimy stuff on your teeth. It's also the slime in your kitchen drain, and the slick coating on river rocks, the kind that sends your foot shooting right out from under you. Leave a water bottle unwashed and you'll get biofilm in there too. We already had perfectly familiar ways of describing it, the film on your teeth, the gunk in the drain, the slippery stones, and yes, that's the stuff. Apparently it's a state in which bacteria gather together and live as a community, all influencing one another. So, not cool at all. Kind of disgusting, really. It turns out bacteria find life easier in a group than on their own, so they set up house together inside that sticky structure. Gross, right? Once you know, you get a lot more serious about brushing. I brush every morning and every night now as if I'm heading into battle against biofilm.&lt;/p&gt;&lt;p&gt;It seems people discovered microorganisms living in the grime on teeth a whole 340 years ago, but the idea of "biofilm" only caught on in the 1970s. Can you believe it, my dear? Back when I was drawing posters for Cavity Prevention Day, I pictured germs in little devil costumes swinging pickaxes, pounding holes into teeth like they were making rice cakes. And the teacher was perfectly happy with that explanation, too. No bio, no film, nothing of the sort.&lt;/p&gt;&lt;p&gt;Ever since I learned about it, biofilm has been on my mind. And now that you've read this, you know too, so from here on out you'll be living in a world with biofilm in it. Sorry about that. I really didn't need to do that to you.&lt;/p&gt;&lt;p&gt;If you have any thoughts, please send me an email. Thank you for stopping by Hobonichi again today.&lt;/p&gt;&lt;p&gt;Learn a new word, and the world gets just a little bigger, for better or for worse...&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#885e0f465c90"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The essay argues that the trendy-sounding word "biofilm" is just a fancy name for the slimy gunk we already know from teeth, drains, and slippery river rocks, and that learning new words can make the world feel bigger, for better or worse.</summary>
-    <published>2026-11-16T10:37:23.819840+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
