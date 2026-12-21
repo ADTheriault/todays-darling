@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-20T08:59:43.409687+00:00</updated>
+  <updated>2026-12-21T10:04:23.791776+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#ebf217f0e682</id>
+    <title>Maybe not knowing is what makes it interesting</title>
+    <updated>2026-12-21T10:04:02.456610+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;What does "interesting" actually mean?&lt;/p&gt;&lt;p&gt;I feel like this is something I've been turning over in my mind for a very long time. In practice, I find things interesting all the time. Things that aren't interesting just aren't. I can decide, fairly easily, that this one's interesting and that one isn't. I don't think there's ever really a case where I agonize, "Hmm, is it interesting? Is it not?" before finally settling on "interesting." Every now and then, much later on, I might think, "Maybe that was interesting after all?" But that's about it.&lt;/p&gt;&lt;p&gt;So what is it, this "interesting," huh?&lt;/p&gt;&lt;p&gt;And it isn't just me. All sorts of people, in all sorts of places, are running their own experiments and thought exercises on what "interesting" really is. Not only the kind of interesting that makes you laugh, either. People are chasing it from every possible angle. We judge each and every thing as interesting or not, and yet the moment we try to pin down what that actually is, we're lost. And as I sit here thinking about it (something I've been thinking about for ages, mind you), I notice that the time spent thinking about it is itself a little bit interesting.&lt;/p&gt;&lt;p&gt;That reminds me, Hobonichi once ran a hiring project called "Looking for Good People." Defining a "good person" is just as hard, but once someone has actually joined us, everyone can say, and truly mean it, "I'm so glad a good person came along." What is that, a "good person," huh? We don't know, but in the end, we all know.&lt;/p&gt;&lt;p&gt;And then there's this whole idea of being "very Hobonichi." We say "gentle, strong, and interesting," but that isn't exactly the same thing as being Hobonichi, is it? Hobonichi is something that's always on the move, after all. Maybe the moment you can say "it's this, and this, and this," that's where the movement stops. Maybe "interesting" is the same way, and once you've figured it out, it's over.&lt;/p&gt;&lt;p&gt;(Send me your thoughts by email. I'll be waiting!)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi today. I started writing this on the night the winner of the M-1 Grand Prix, the big comedy competition, was decided.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#ebf217f0e682"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The essay argues that we effortlessly judge things as "interesting" yet can never define the word, much like "good person" or "very Hobonichi," suggesting that some qualities resist definition because pinning them down would end the living, ongoing movement that makes them meaningful.</summary>
+    <published>2026-12-21T10:04:02.456610+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#751cb847cdf5</id>
     <title>Idle thoughts on a Saturday in December</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The essay argues that badmouthing only becomes harmful when it's broadcast publicly, like insults scrawled on a "Badmouth Wall," which the internet has turned into a business. The author admits to being drawn to such talk yet concludes it is wrong and resolves not to take part in it.</summary>
     <published>2026-11-20T10:53:48.419165+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#912262ff3deb</id>
-    <title>So afraid of empty time that I got rid of it, and then...</title>
-    <updated>2026-11-19T11:06:03.263880+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;I feel a great many things, think a great many things, turn a great many things over in my mind. And I also feel that I wish I had more empty time. Which gets me thinking about empty time. Which in turn gets me wondering what I ought to do with empty time. See? There I go again, thinking. Filling up the precious empty time I had. This is a kind of illness, probably. It's my illness, and the illness of everyone living in this day and age. We can't bear empty time.&lt;/p&gt;&lt;p&gt;Back when I was in elementary school or so, I had empty time. With nothing else for it, I'd often just lie there staring at the ceiling. Not television, not manga or books, just the ceiling, or sometimes the chest of drawers, or the sliding paper doors. "Why do they call a chest of drawers a chest of drawers?" I'd wonder, again and again, and then give it up. But that question, "Why do they call a chest of drawers a chest of drawers?", may well be where all my thinking began.&lt;/p&gt;&lt;p&gt;Empty time made me restless, and its blankness was hard to bear. How could I fill it? How could I make it go away? That's all I ever thought about, and I schemed, experimented, and put plan after plan into action. For decades upon decades, that's all I've been doing.&lt;/p&gt;&lt;p&gt;There are passive ways to erase empty time, too. You can just watch TV or read manga. But when those turn out to be dull, they start to feel like empty time themselves, which makes them dangerous.&lt;/p&gt;&lt;p&gt;So, to fill my empty time myself, in my own way, I'm forever stocking up on raw material, nibbling at it, swallowing it down. What lies before me becomes a mountain of raw material for filling empty time. The books I don't read, the recordings I never watch, the work I've left half done, the food I want to eat, the scenery I want to gaze at, the places I want to visit, the pleasures other people are enjoying: all of it will someday fill my empty time, and so it keeps piling up until the warehouse is full. Having my empty time filled becomes simply the way things are. And once you've done away with all that frightening empty time, you find it hard to breathe.&lt;/p&gt;&lt;p&gt;If any of this strikes a chord, please write in and tell me. Thank you, as always, for stopping by Hobonichi today. I didn't set out to write anything gloomy. I just wrote it, that's all.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#912262ff3deb"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The essay argues that modern people, including the author, feel compelled to fill every spare moment with thinking, distraction, or planned pursuits, and that this constant filling of empty time leaves little room to breathe. It traces this restlessness back to childhood boredom, when staring at the ceiling first sparked a lifelong habit of thought.</summary>
-    <published>2026-11-19T11:06:03.263880+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
