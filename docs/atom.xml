@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-26T09:25:40.797161+00:00</updated>
+  <updated>2026-12-27T09:48:40.013037+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#d03b3e8084bf</id>
+    <title>Faux-healthy me, and whales, and hippos, and so on</title>
+    <updated>2026-12-27T09:48:23.255260+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;I still wake up to my iPhone alarm, so that much is the same. This morning it was the "Rabbit Rap" that got me up. But it went off at 8 a.m., so really, it's a whole different thing. I still take my pills first thing, same as always, but then thirty minutes later I'm already sitting down to breakfast. I'm a bit short on sleep, I'll admit, but I'm not foggy. Blue sky, a soft breeze, the kind of scene you'd hear about in an old pop ballad, and there I am, drinking a green smoothie, eating an omelet stuffed with as many fillings as I like, gazing out at the distant view and thinking, "This might be nice..."&lt;/p&gt;&lt;p&gt;Honestly, it feels like I'm in disguise, playing the part of some healthy person. I even brush my teeth by hand, putting real effort into it instead of using the electric toothbrush. I'd been thinking I might read a book, but nobody told me to, and there's no obligation whatsoever to start, so for now I'm just not reading.&lt;/p&gt;&lt;p&gt;More to the point, there's a question that's stumped me for years: "A small whale is a dolphin, and the biggest dolphin is an orca." I love that even when you look it up properly, that's still the conclusion you land on. Roughly speaking, it seems they're all whales. Humans have been calling them different names depending on their size, but it turns out you can just call them all whales. Get it? I got it, but I didn't really get it. Today, though, the faux-healthy person that is me finally understood. There are all kinds of dogs, but a chihuahua and a Great Dane are each, every one of them, a dog. It's the same thing. There are all kinds of whales, but dolphins, orcas, humpbacks, every one of them is (actually) a whale. On the morning of December 26, 2026, I came to understand this. Yes, I did.&lt;/p&gt;&lt;p&gt;And let me throw in one more thing. Apparently, of all the mammals living on land, the closest relative of the whale is the hippo. Whether you're allowed to go so far as to call a hippo a whale, I don't know. Somehow I suspect you're probably not. But I went and learned something else, too: whales, it seems, are even-toed ungulates, just like hippos, pigs, and cows.&lt;/p&gt;&lt;p&gt;(Anyway, email me about anything. I'll read it.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. You know, even a little chat on the street corner has a certain holiday feel to it.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#d03b3e8084bf"/>
+    <link href="https://www.1101.com/"/>
+    <summary>A playful, reflective diary entry about a quiet morning off the usual routine, where the narrator finds a long-puzzling idea suddenly clear: a small whale is still a whale, just as a chihuahua and a Great Dane are both dogs, so categories can be understood as broader than their labels suggest.</summary>
+    <published>2026-12-27T09:48:23.255260+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#4b394d879b59</id>
     <title>Slow reading is lovely, you get to walk alongside the author</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The essay argues that some skills, like swimming, can only be learned by actually doing them in the real world, not by reading or asking an AI for instructions, and it suggests we should let go of our habit of "reading first" before trying things.</summary>
     <published>2026-11-26T11:52:32.394629+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#275ea5e1e9f7</id>
-    <title>It wasn't Jomon pottery, but still</title>
-    <updated>2026-11-25T12:05:46.915476+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Besides the workbook and the picture diary, our summer vacation homework included something called the "free project." Naturally, I was the kind of kid who waited until the very last days of August, then panicked ("Oh no, what am I going to do?!") and could barely manage to scramble through filling in the blanks of the workbook. And yet, for some reason, I was brimming over with a desire to make my free project into something fun. Every year at summer's end I'd produce some peculiar creation, and I think it may have gone over well with about three of my classmates. But a "work" short on time, effort, skill, and passion was never going to win anyone's applause.&lt;/p&gt;&lt;p&gt;Among those rather sorry memories, the one I remember most vividly is the "Jomon pottery." People in ancient times would knead clay, roll it out thin like a snake, coil it round and round, and shape it into a vessel. Maybe pressing in the cord patterns is what makes it Jomon, but a schoolkid in the Showa era had no room for that sort of thing. No time, no skill. Just make something more or less bowl-shaped out of dirt. Then, if you stuck it in a bonfire, you'd surely end up with "pottery." If shaggy-bearded Jomon folk could do it way back when, how hard could it be? I had more than enough foolishness to think exactly that.&lt;/p&gt;&lt;p&gt;I'm a little amazed no grown-up scolded me, but I gathered up scraps of wood, set them alight, and built a bonfire. Right in the middle, I placed "the thing that would soon become pottery." No matter how many branches I added, no matter how long it burned, "the thing that would become pottery" only gave off billows of steam, grew hot, and slowly dried out. A hot, dry clod of earth... and that's all it ever stayed, no matter how long I waited.&lt;/p&gt;&lt;p&gt;The person I am now could understand what was missing and why, and might even manage a slightly more respectable failure. But the elementary schooler I was back then couldn't do any more than that, that day. What I had was a lump of dirt, charred black in places, that might, if you squinted, pass for a lukewarm pot. Even to me, its maker, it looked nothing like Jomon pottery, however you viewed it, and I never brought it to school as my summer project. Still, the person I am now would like to tell that boy: you know, it was good that you did it, just as it was.&lt;/p&gt;&lt;p&gt;If you feel like it, please send me an email with your thoughts.&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today.&lt;/p&gt;&lt;p&gt;Feeling like you can do it, giving it a try, and finding you can't: that matters too.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#275ea5e1e9f7"/>
-    <link href="https://www.1101.com/"/>
-    <summary>A childhood summer project to make "Jomon pottery" by burning a clay lump in a bonfire ended in failure, yet the adult narrator looks back fondly on that boy's earnest attempt, recognizing that simply trying, even when it fails, has its own value.</summary>
-    <published>2026-11-25T12:05:46.915476+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
