@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2026-12-31T10:10:42.301699+00:00</updated>
+  <updated>2027-01-01T10:41:12.430187+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#7cc4b81de037</id>
+    <title>We owe it all to almost</title>
+    <updated>2027-01-01T10:40:50.498387+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Well, that caught me off guard. In the blink of an eye, it was 2027.&lt;/p&gt;&lt;p&gt;It happens every year, of course. At midnight, a new year begins. It would be a real problem if it didn't, so thank goodness it dawned. Happy New Year.&lt;/p&gt;&lt;p&gt;We'll be doing Hobonichi again this year. Don't ask me to explain what Hobonichi is, because I can't. Hobonichi is Hobonichi. HOBO is HOBO.&lt;/p&gt;&lt;p&gt;Come to think of it, the word "almost" (the "hobo" in Hobonichi, which means something like "almost daily") is really something. "Almost" has no precision to it. (Which is why mistakes are allowed to slip through.) "Almost" shows no sign of a strong will. (Which makes it easy to start things and stop them.) "Almost" doesn't make promises. (So it never breaks any.)&lt;/p&gt;&lt;p&gt;Somehow, the fact that our Hobonichi began as "almost daily" is the very reason we've been able to keep going as Hobonichi, still "almost," without growing bored and without losing heart. Without that "almost," we'd have hit a dead end long ago, and if we hadn't been "almost," we could never have tried so many different things. I mean, we've been at this for almost twenty-nine years now. We do take it seriously enough, but I think the reason we've managed to stay fairly easygoing, and never grim or desperate about it, is that we were "almost."&lt;/p&gt;&lt;p&gt;If you asked me whether I saw all this coming, I could honestly answer, "Almost, yes." That's partly because it really is how I felt, and partly because, back then, I'd been lucky enough to stumble upon "almost."&lt;/p&gt;&lt;p&gt;Thank you, "almost." Let's hand it out to everyone, the way rice cakes are tossed to the crowd at a roof-raising. Hobonichi will carry on just as it always has, in almost fine form. Please look after us again this year. Almost.&lt;/p&gt;&lt;p&gt;(And if you feel like it, do send us a New Year's email.)&lt;/p&gt;&lt;p&gt;Thank you, as always, for stopping by Hobonichi today.&lt;/p&gt;&lt;p&gt;Now then, will this new year turn out to be long, or short, I wonder?&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#7cc4b81de037"/>
+    <link href="https://www.1101.com/"/>
+    <summary>The essay finds a quiet virtue in "almost": the Hobonichi diary's "almost daily" spirit, which avoids rigid promises, has kept the author's long-running project easygoing, flexible, and joyful rather than grim or exhausted.</summary>
+    <published>2027-01-01T10:40:50.498387+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#cab7e1cf348b</id>
     <title>The people I like, the people I look up to</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>The author renames his daily Hobonichi column "Itoi's Standing Chat," embracing the image of a regular who shows up every day to chat briefly and informally, in place of the earlier "Today's Darling" name, which had become a joke that newcomers found puzzling.</summary>
     <published>2026-12-01T20:23:48.862651+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#6a8e898c6758</id>
-    <title>Sleep, wake up, go somewhere, eat</title>
-    <updated>2026-11-30T12:55:54.417485+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;The question I've been asked more than any other is probably, "What time do you go to bed, and what time do you get up?" The answer hasn't changed since I started Hobonichi in 1998, so in its own way it's a regular schedule. I go to sleep a little after four in the morning and get up at ten or ten-thirty. When I have travel plans or work in the morning, a doctor's appointment, or a line to stand in outside some shop, I grit my teeth and get up earlier, but going to bed earlier is a much harder thing to pull off. It's been this way for about thirty years. Someday I'd like to rebuild my sleeping life from the foundations up.&lt;/p&gt;&lt;p&gt;Another question I get is, "What do you do on your days off?" The answer to that one is all over the place. Mostly I go to places I feel I ought to visit, or places I'd like to visit, but there are also days when I more or less put down roots on the sofa from morning to night. There were times I felt a little regretful about getting nothing done, and even wrote as much in my Hobonichi Techo. But I know perfectly well there's nothing to regret. Somewhere in the back of my mind, I suppose I was thinking of Hobonichi, of my family, of the world and the people in it. But I've decided that the rest of the time I do enough grown-up work to have earned a day of lazing around. If I'm doing things properly, without pushing myself too hard, that's good enough.&lt;/p&gt;&lt;p&gt;Yesterday was Sunday, the day after our shareholders' meeting, so it would have been perfectly fine to sigh, "Whew, I'm worn out," and take it easy. But it was also the day of a lecture by Toshiaki Kosakai, marking his visit to Japan, and I'd bought a ticket ages ago. It was so interesting. If you'll allow me to be a little full of myself, the very things I'd want to say kept coming in through my ears, and I found myself thinking, "Yes, that's it, that's exactly it!" I'd always found his books tough going, hard to chew through, but hearing the ideas in his own voice, I started to feel I understood. I couldn't help asking him a question about it. Okuno (Okkun) had come along with me, and the whole way home we kept saying how glad we were that we'd gone.&lt;/p&gt;&lt;p&gt;For dinner, my boss and I were of one mind, so it was rice porridge.&lt;/p&gt;&lt;p&gt;(As always, I'm waiting for your emails with thoughts and comments.)&lt;/p&gt;&lt;p&gt;Thank you for stopping by Hobonichi again today. Whoops, Monday is already here, for those of you reading and for me as well.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#6a8e898c6758"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The author describes his unchanging sleep schedule and his relaxed attitude toward days off, arguing that rest is earned through steady, sincere work. He then recounts a lecture that felt personally meaningful, suggesting that a day spent on intellectual nourishment can be as fulfilling as any day of rest.</summary>
-    <published>2026-11-30T12:55:54.417485+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
