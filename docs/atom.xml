@@ -2,13 +2,27 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://adtheriault.github.io/todays-darling/atom.xml</id>
   <title>Today's Darling</title>
-  <updated>2027-01-01T15:27:38.004496+00:00</updated>
+  <updated>2027-01-02T09:53:29.127490+00:00</updated>
   <link href="https://adtheriault.github.io/todays-darling/" rel="alternate" type="text/html"/>
   <link href="https://adtheriault.github.io/todays-darling/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.1101.com/" rel="via" type="text/html" hreflang="ja"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <icon>https://adtheriault.github.io/todays-darling/images/hobonichi-logo.png</icon>
   <subtitle>Daily essays by Shigesato Itoi from 1101.com, translated to English.</subtitle>
+  <entry>
+    <id>https://adtheriault.github.io/todays-darling/#52a164a84dea</id>
+    <title>Regions, land, and the ties of place</title>
+    <updated>2027-01-02T09:53:08.886822+00:00</updated>
+    <author>
+      <name>Shigesato Itoi</name>
+    </author>
+    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;Aoyama Kumano Shrine was very close to Hobonichi's previous office, maybe a five-minute walk. So that's what came to mind: I could just go there. It was a warm, gusty New Year's Day, a nice enough day for the year's first shrine visit. Meiji Shrine, of course, was bound to be packed. On top of that, I heard later that a huge tree had come down there and caused quite a commotion.&lt;/p&gt;&lt;p&gt;I paid my respects at Aoyama Kumano Shrine, which is neither large nor small, and the fortune I drew was a "blessing yet to come." Its poem went something like: "How lovely the color of young leaves as they sprout, with the flowers and fruit to come already in sight." I rather liked that. When I was young, I badly wanted a "great blessing" or at least a plain "blessing." These days, though, I'm very fond of the "blessing yet to come" kind. Receiving a little bit of good fortune, like a small bonus, suits me better than anything. Then again, I'd be happy with great, middling, or small blessings too.&lt;/p&gt;&lt;p&gt;Hobonichi is now based in Kanda Nishikicho, but our address has changed many, many times. We started out in Omotesando, where Tokyo Itoi Shigesato Office used to be. When we launched Hobonichi on the internet, we decided we wanted somewhere more inconvenient, a place people wouldn't drop by, so we rented a house in Higashi-Azabu, a thirty-minute walk from Roppongi. We even gave the area our own name, "Mouse Hole," since it was near the neighborhood of Mamiana, whose name means "Badger Hole." After that we moved to Gyoran-zaka in Mita, to a place we called "the Bright Building," and eventually, tired of being inconvenient, we came back to Kotto-dori in Minami-Aoyama. Next we moved to a building on Aoyama-dori where the fashion brand VAN used to be, and then to Kita-Aoyama, right across from Jingu Stadium. We stayed there about four years before coming here to Kanda.&lt;/p&gt;&lt;p&gt;When your home base changes, your perspective changes a great deal too. Just moving around within Tokyo, Hobonichi itself changed enormously. In that sense, setting up Hobonichi in Kesennuma after the Great East Japan Earthquake was a big deal, and so is having TOBICHI Kyoto open as a shop in Kyoto, and now Hobo no Eki AKAGI on Mount Akagi. All of them have had a big influence on what we do and how we think.&lt;/p&gt;&lt;p&gt;In the age of the internet and AI, people often say it doesn't matter where you are, and I say it too sometimes, but it isn't really true. Place matters just as much as knowledge, and as much as blood. (In Japanese, the words for all three share the very same sound.) Place, knowledge, and blood are each tremendous media in their own right.&lt;/p&gt;&lt;p&gt;(Send me an email with your thoughts, or about anything else, for that matter.)&lt;/p&gt;&lt;p&gt;Thank you for coming to Hobonichi again today. Every New Year's Day I think of Noto, and our ties there continue.&lt;/p&gt;</content>
+    <link href="https://adtheriault.github.io/todays-darling/#52a164a84dea"/>
+    <link href="https://www.1101.com/"/>
+    <summary>This essay reflects on how a place shapes a person's perspective and work, tracing Hobonichi's many office moves around Tokyo and beyond and arguing that location matters as much as knowledge or heritage despite the internet's promise otherwise.</summary>
+    <published>2027-01-02T09:53:08.886822+00:00</published>
+    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
+  </entry>
   <entry>
     <id>https://adtheriault.github.io/todays-darling/#7cc4b81de037</id>
     <title>We owe it all to almost</title>
@@ -413,20 +427,6 @@
     <link href="https://www.1101.com/"/>
     <summary>Falling in love with something happens on its own terms, and the writer wonders why some things, despite being liked and admired, never quite let us fall for them, while others draw us in effortlessly.</summary>
     <published>2026-12-03T01:35:14.301740+00:00</published>
-    <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
-  </entry>
-  <entry>
-    <id>https://adtheriault.github.io/todays-darling/#11271ac5b64e</id>
-    <title>So I guess this is the very first of Itoi's standing chats (ha)</title>
-    <updated>2026-12-01T20:23:48.862651+00:00</updated>
-    <author>
-      <name>Shigesato Itoi</name>
-    </author>
-    <content type="html">&lt;div style="text-align: center; margin-bottom: 20px;"&gt;&lt;img src="https://adtheriault.github.io/todays-darling/images/darling.png" alt="Hobonichi Darling" style="max-width: 300px; height: auto;"/&gt;&lt;/div&gt;&lt;p&gt;So. I've decided. I've made up my mind. I have a new name for this short piece I've been writing all this time, the thing we used to call "Today's Darling," or its title, or whatever you'd call it. From now on it's "Itoi's Standing Chat," as in the kind of chat you have on your feet, in passing.&lt;/p&gt;&lt;p&gt;Let me explain. When I started this place, Hobonichi, back in 1998, I wanted it to be something like a shop that stays open on Saturdays and Sundays, too. And the proprietor of that shop, the boss, let's say, isn't really doing any particular work, but he's always there. "That old guy is always around, without fail," people grumble. That was the important part, I thought. So anyway, I showed my face pretty much every day, or rather, every single day, never once taking a break. And the things that old guy wrote were what we called "Today's Darling."&lt;/p&gt;&lt;p&gt;Back then, as a joke, I deliberately had everyone call me "Darling." Come on, it's embarrassing to say out loud, isn't it? "Darling"... It's a bit much, a bit too clever by half, and who's behind it? Me, that's who, this goofy old geezer. But as the years went by, the embarrassment wore away, and everyone, myself included, got so they could say "Darling" without batting an eye. For people who'd only just found Hobonichi, though, it was more like, "What's with this 'Darling' business?" So we said, all right, let's retire the "Darling." That's where we ended up, but (long story short) I've gone on long enough.&lt;/p&gt;&lt;p&gt;Anyway, it struck me that this is something like the standing chat of an old guy who shows up every day. In the same spirit I had when I started Hobonichi, it's a place where I talk for a little while, along the lines of "Hey, thanks for coming by again today. Oh, by the way...", sometimes casually, sometimes grudgingly, sometimes oddly in earnest. And since the old guy doing the talking is just Itoi, I can't pin it on anybody else. It's Itoi. That's what I settled on, sort of slithering my way into it. Well, if I change it again, it's not as if anyone's going to scold me. So that's the deal. Hope you'll bear with me.&lt;/p&gt;&lt;p&gt;(We're always happy to get your emails with thoughts and comments, anytime!)&lt;/p&gt;&lt;p&gt;Thanks for stopping by Hobonichi again today. Come to think of it, I realized I really do love a good chat on my feet.&lt;/p&gt;</content>
-    <link href="https://adtheriault.github.io/todays-darling/#11271ac5b64e"/>
-    <link href="https://www.1101.com/"/>
-    <summary>The author renames his daily Hobonichi column "Itoi's Standing Chat," embracing the image of a regular who shows up every day to chat briefly and informally, in place of the earlier "Today's Darling" name, which had become a joke that newcomers found puzzling.</summary>
-    <published>2026-12-01T20:23:48.862651+00:00</published>
     <media:thumbnail url="https://adtheriault.github.io/todays-darling/images/darling.png" height="144" width="200"/>
   </entry>
 </feed>
